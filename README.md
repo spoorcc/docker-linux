@@ -39,10 +39,14 @@ This project sets up a development environment for creating a graphical user int
    kas build kas.yml
    ```
 
-4. **Run the LVGL Demo**: After building the image, you can run the LVGL widgets demo to test the GUI.
+4. **Run the LVGL Demo**: 
 
-5. **Access the GUI**: Use noVNC to access the GUI remotely. Follow the instructions in the `noVNC/README.md` for setup and usage.
+```bash
+cd kas
+source poky/oe-init-build-env
+runqemu qemuarm core-image-minimal nographic slirp
+```
 
-## Contributing
+Stop the demo
 
-Contributions are welcome! Please open an issue or submit a pull request for any improvements or bug fixes.
+- `ctrl`+`a`  `x`
